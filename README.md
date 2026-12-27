@@ -1,3 +1,51 @@
+# SWE 303 Software Testing Project
+
+Team: **Genti**, **Henea**, **Bjorni**
+
+This project is based on [hospital-management-system](https://github.com/ZainAftab-dev/hospital-management-system) by Zain Aftab and team (MIT license). The original README follows our duties.
+
+## Class responsibilities
+
+| Genti: patients and billing | Henea: pharmacy and doctors | Bjorni: users and app |
+|---|---|---|
+| `Person`, `Patient` | `Medicine`, `Prescription` | `User`, `UserDAO` |
+| `MedicalRecord`, `Appointment` | `MedicineDAO`, `MedicineService` | `UserService`, `PasswordUtils` |
+| `Billing`, `PDFGenerator` | `Doctor`, `Nurse` | `LoginFrame`, `DashboardFrame` |
+| `PatientDAO`, `PatientService` | `DoctorDAO`, `DoctorService` | `UserManagementPanel`, `ReportsPanel` |
+| `ValidationUtils` | `FileBasedDAO` | `Main` |
+| `PatientManagementPanel` | `PharmacyManagementPanel` | `AuthenticationException` |
+| `BillingManagementPanel` | `DoctorManagementPanel` | `DataAccessException` |
+| `AppointmentManagementPanel` | | `ValidationException` |
+
+## Part 1: Static testing, documentation and GitHub (25%)
+
+| Duty | Responsible |
+|---|---|
+| SpotBugs and SonarQube reports | Bjorni |
+| Documentation style and detail | Bjorni leads, everyone writes their own sections |
+| Regular commits, branches and pull requests | Everyone |
+
+## Part 2: Testing analysis (25%)
+
+| Member | Boundary value testing | Equivalence class / decision table | Code coverage (statement, branch, condition, MC/DC) |
+|---|---|---|---|
+| Genti | `Billing.setDiscount` | Equivalence class: age discount (to be added) | `ValidationUtils.isValidName` |
+| Henea | `MedicineService.updateQuantity` | Equivalence class: stock status (to be added) | `MedicineService.add` |
+| Bjorni | `Person.setAge` | Decision table: login conditions (to be added) | `PasswordUtils.isStrongPassword` |
+
+## Part 3: Unit, integration and system testing (50%)
+
+| Duty | Responsible |
+|---|---|
+| Unit tests for own classes (methods not used in Part 2) | Everyone |
+| Integration testing, Bottom-Up strategy (drivers only) | Genti |
+| System testing | Henea |
+| Coverage reports | Bjorni |
+
+Every test case records its expected output, result, reason, type (unit, integration or system) and responsible member. Any code change made for testing is documented with its reason.
+
+---
+
 <div align="center">
 
 <img src="logo.png" alt="ZM Hospital logo" width="90"/>
@@ -99,8 +147,8 @@ hospital-management-system/
 **Command line**
 
 ```bash
-git clone https://github.com/ZainAftab-dev/hospital-management-system.git
-cd hospital-management-system
+git clone https://github.com/gzenelaj24/Software-Testing-Hospital-Managment.git
+cd Software-Testing-Hospital-Managment
 
 # put the iText jar in a lib folder
 mkdir lib
