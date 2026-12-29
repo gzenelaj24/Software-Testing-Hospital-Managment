@@ -31,3 +31,6 @@ bin/
 lib/
 *.jar
 *.class
+
+### Maven ###
+target/
